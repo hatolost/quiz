@@ -5,10 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>De Lage Landen Top 26/27 quiz</title>
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:'Comfortaa';font-style:normal;font-weight:400;font-display:swap;src:url(comfortaa-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Comfortaa';font-style:normal;font-weight:600;font-display:swap;src:url(comfortaa-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Comfortaa';font-style:normal;font-weight:700;font-display:swap;src:url(comfortaa-latin-700-normal.woff2) format('woff2')}
 :root{--slate:#2D4357;--cyan:#00ADEF;--yellow:#FFF200;--white:#FFFFFF}
 *{box-sizing:border-box}
 body{margin:0;background:var(--slate);color:var(--white);font-family:'Comfortaa',system-ui,sans-serif;line-height:1.5}
@@ -76,9 +75,17 @@ footer{font-size:14px;opacity:.85;padding-top:8px}
     </div>
     <p id="msg" class="msg" hidden></p>
   </section>
+  <section class="card join" id="formulier">
+    <h2>Doe mee met de voorbereiding</h2>
+    <p>Vul vóór <b>24 december</b> in: je naam, een nummer dat we moeten draaien en een paar leuke feitjes. Ouders vullen onderaan ook nog een korte sectie in.</p>
+    <p>Foto's stuur je per WhatsApp naar Tobias.</p>
+    <iframe class="form" src="https://docs.google.com/forms/d/e/1FAIpQLScQfqKyGo2Juu7Eech4b2rvmm0ObsBjLKCDJP35K99JFTz-RA/viewform?embedded=true" title="Formulier De Lage Landen Top 26/27" loading="lazy">Laden…</iframe>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScQfqKyGo2Juu7Eech4b2rvmm0ObsBjLKCDJP35K99JFTz-RA/viewform" target="_blank" rel="noopener">Formulier openen in een nieuw tabblad</a>
+  </section>
   <section class="card info">
     <p class="date">31 december</p>
-    <p>quiz vanaf circa 16:30 tot middernacht</p>
+    <p>inloop vanaf 12:00 · quiz vanaf circa 16:30</p>
+    <p>tot middernacht</p>
     <p>bij ons thuis. Blijf slapen en eet gezellig mee.</p>
   </section>
   <section>
@@ -89,14 +96,11 @@ footer{font-size:14px;opacity:.85;padding-top:8px}
     <h2>Feitje van de dag</h2>
     <p id="fact">Even laden...</p>
   </section>
-  <section class="card join" id="formulier">
-    <h2>Doe mee met de voorbereiding</h2>
-    <p>Vul vóór 27 december in: je naam, een nummer dat we moeten draaien en een paar leuke feitjes. Ouders vullen onderaan ook nog een korte sectie in.</p>
-    <p>Foto's stuur je per WhatsApp naar Tobias.</p>
-    <iframe class="form" src="https://docs.google.com/forms/d/e/1FAIpQLScQfqKyGo2Juu7Eech4b2rvmm0ObsBjLKCDJP35K99JFTz-RA/viewform?embedded=true" title="Formulier De Lage Landen Top 26/27" loading="lazy">Laden…</iframe>
-    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScQfqKyGo2Juu7Eech4b2rvmm0ObsBjLKCDJP35K99JFTz-RA/viewform" target="_blank" rel="noopener">Formulier openen in een nieuw tabblad</a>
+  <section class="fact">
+    <h2>Kijk regelmatig terug</h2>
+    <p>Hier duikt voor de avond van alles op. Een vraag, een feitje, een hint. Je weet nooit wanneer.</p>
   </section>
-  <footer>Meer informatie volgt via de appgroep en deze pagina.</footer>
+    <footer>Meer informatie volgt via de appgroep en deze pagina.</footer>
 </main>
 <noscript><p style="padding:20px">Zet JavaScript aan voor de aftelklok en het feitje van de dag.</p></noscript>
 <script>
